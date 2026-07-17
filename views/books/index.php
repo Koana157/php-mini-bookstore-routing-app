@@ -46,6 +46,7 @@ function stockClass(int $availableQuantity): string
             <a href="/books/create">Create Book</a>
             <a href="/health">Health</a>
             <a href="/login">Login</a>
+            <a href="/logout">Logout</a>
         </nav>
     </header>
 
