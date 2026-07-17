@@ -1,0 +1,16 @@
+{
+    "name": "student/php-mini-bookstore-routing-app",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Koana157",
+            "email": "namkhoa23110173@gmail.com"
+        }
+    ],
+    "require": {}
+}
